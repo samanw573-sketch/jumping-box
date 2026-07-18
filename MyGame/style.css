@@ -1,0 +1,5 @@
+body { margin: 0; background: linear-gradient(to bottom, #87CEEB, #E0F7FA); display: flex; justify-content: center; align-items: center; height: 100vh; font-family: 'Comic Sans MS', cursive; }
+#gameCanvas { border: 10px solid #FFD700; border-radius: 20px; background: #1a1a2e; box-shadow: 0 0 20px rgba(0,0,0,0.5); }
+#menu { position: absolute; text-align: center; color: #fff; background: rgba(255, 69, 0, 0.9); padding: 30px; border-radius: 20px; border: 5px solid white; }
+button { padding: 15px 25px; font-size: 20px; cursor: pointer; margin: 10px; border-radius: 10px; border: none; background: #FFD700; color: #000; font-weight: bold; transition: 0.3s; }
+button:hover { background: #fff; transform: scale(1.1); }
